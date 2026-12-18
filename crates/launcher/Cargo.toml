@@ -1,0 +1,26 @@
+[package]
+name = "recomp-launcher"
+version = "0.1.0"
+edition = "2021"
+description = "Modular GPUI launcher/settings UI for native game recomps"
+
+[dependencies]
+gpui = "0.3.0"
+gpui_platform = "0.3.0"
+wgpu = "0.19"
+mlss-gba = { path = "../../../mlss-rs/crates/mlss-gba", default-features = false }
+mlss-ppu = { path = "../../../mlss-rs/crates/mlss-ppu" }
+mlss-arm = { path = "../../../mlss-rs/crates/mlss-arm" }
+mlss-recomp-rt = { path = "../../../mlss-rs/crates/mlss-recomp-rt" }
+serde = { version = "1", features = ["derive"] }
+toml = "0.8"
+dirs = "6"
+env_logger = "0.11"
+log = "0.4"
+winit = "0.30"
+pollster = "0.3"
+glam = "0.24"
+bytemuck = { version = "1.14", features = ["derive"] }
+
+[profile.release]
+opt-level = 2
